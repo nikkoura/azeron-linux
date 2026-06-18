@@ -16,9 +16,9 @@
     "build:mac": "npm run patch:mac && electron-builder --mac dmg zip --arm64"
   },
   "devDependencies": {
-    "@electron/rebuild": "^3.7.1",
-    "electron": "30.0.9",
-    "electron-builder": "^25.1.8"
+    "@electron/rebuild": "^4.0.4",
+    "electron": "39.8.5",
+    "electron-builder": "^26.15.0"
   },
   "build": {
     "appId": "com.azeron.software",
